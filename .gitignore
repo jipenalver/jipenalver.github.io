@@ -1,1 +1,5 @@
+# Ignore Visual Studio Code settings folder
 .vscode
+
+# AI
+/graphify-out
