@@ -702,37 +702,90 @@ section .container {
 /*--------------------------------------------------------------
 # Skills
 --------------------------------------------------------------*/
-.skills .progress {
-  height: 60px;
-  display: block;
-  background: none;
-  border-radius: 0;
+.skills .skill-card {
+  height: 100%;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border-top: 2px solid #18d26e;
 }
 
-.skills .progress .skill {
-  padding: 10px 0;
+.skills .skill-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.skills .skill-card h3 i {
+  font-size: 22px;
+  line-height: 1;
+  color: #18d26e;
+}
+
+.skills .skill-card ul {
+  list-style: none;
   margin: 0;
-  text-transform: uppercase;
-  display: block;
-  font-weight: 600;
+  padding: 0;
+}
+
+.skills .skill-card li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 8px;
+  transition: background 0.3s;
+}
+
+.skills .skill-card li + li {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.skills .skill-card li:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.skills .skill-logo {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.skills .skill-logo img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.skills .skill-logo i {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.skills .skill-name {
+  flex: 1;
   font-family: "Poppins", sans-serif;
-  color: #fff;
+  font-weight: 500;
 }
 
-.skills .progress .skill .val {
-  float: right;
-  font-style: normal;
+.skills .skill-years {
+  font-size: 13px;
+  color: #aaaaaa;
+  white-space: nowrap;
 }
 
-.skills .progress-bar-wrap {
-  background: rgba(255, 255, 255, 0.2);
-}
-
-.skills .progress-bar {
-  width: 1px;
-  height: 10px;
-  transition: 0.9s;
-  background-color: #18d26e;
+.skills .skill-years b {
+  margin-right: 2px;
+  font-family: "Poppins", sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #18d26e;
 }
 
 /*--------------------------------------------------------------
