@@ -665,38 +665,44 @@ section .container {
 }
 
 .counts .count-box {
-  padding: 30px 30px 25px 30px;
-  width: 100%;
-  position: relative;
+  height: 100%;
+  padding: 24px 12px;
   text-align: center;
   background: rgba(255, 255, 255, 0.08);
+  border-top: 2px solid #18d26e;
+  transition: background 0.3s;
+}
+
+.counts .count-box:hover {
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .counts .count-box i {
-  position: absolute;
-  top: -25px;
-  left: 50%;
-  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 12px;
   font-size: 24px;
-  background: rgba(255, 255, 255, 0.1);
-  padding: 12px;
+  line-height: 1;
   color: #18d26e;
-  border-radius: 50px;
-  line-height: 0;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
 }
 
-.counts .count-box span {
-  font-size: 36px;
-  display: block;
+.counts .count-value {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(26px, 7vw, 40px);
   font-weight: 600;
-  color: #fff;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
 }
 
 .counts .count-box p {
-  padding: 0;
-  margin: 0;
-  font-family: "Raleway", sans-serif;
+  margin: 4px 0 0;
   font-size: 14px;
+  color: #aaaaaa;
 }
 
 /*--------------------------------------------------------------
