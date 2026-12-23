@@ -617,44 +617,75 @@ section .container {
   }
 }
 
-.about-me .content h3 {
+.about-me .about-intro {
+  margin-bottom: 24px;
+  font-size: 28px;
   font-weight: 700;
-  font-size: 26px;
+  line-height: 1.4;
+}
+
+.about-me .about-intro .typed {
   color: #18d26e;
 }
 
-.about-me .content ul {
-  list-style: none;
-  padding: 0;
+.about-me .content h4 {
+  margin: 28px 0 14px;
+  font-size: 18px;
+  font-weight: 700;
 }
 
-.about-me .content ul li {
+.about-me .about-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-me .about-cards li {
   display: flex;
   align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border-top: 2px solid #18d26e;
+  transition: background 0.3s;
 }
 
-.about-me .content ul strong {
-  margin-right: 10px;
+.about-me .about-cards li:hover {
+  background: rgba(255, 255, 255, 0.12);
 }
 
-.about-me .content ul i {
-  font-size: 16px;
-  margin-right: 5px;
+.about-me .about-cards i {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
   color: #18d26e;
-  line-height: 0;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
 }
 
-.about-me .content .stack-box {
-  padding: 10px;
-  cursor: pointer;
+.about-me .about-cards b {
+  display: block;
+  min-height: 1.5em;
+  font-size: 15px;
 }
 
-.about-me .content .stack-box:hover {
-  transform: translateY(-5px);
+.about-me .about-cards small {
+  display: block;
+  font-size: 13px;
+  color: #aaaaaa;
 }
 
-.about-me .content p:last-child {
-  margin-bottom: 0;
+@media (max-width: 767px) {
+  .about-me .about-cards {
+    grid-template-columns: 1fr;
+  }
 }
 
 /*--------------------------------------------------------------
@@ -1072,7 +1103,7 @@ section .container {
   color: #fff;
 }
 
-.portfolio .portfolio-stack {
+.tech-stack {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -1081,7 +1112,7 @@ section .container {
   list-style: none;
 }
 
-.portfolio .portfolio-stack li {
+.tech-stack li {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1091,7 +1122,7 @@ section .container {
   border-radius: 10px;
 }
 
-.portfolio .portfolio-stack img {
+.tech-stack img {
   width: 20px;
   height: 20px;
   object-fit: contain;
