@@ -843,61 +843,134 @@ section .container {
 # Resume
 --------------------------------------------------------------*/
 .resume .resume-title {
-  font-size: 26px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 40px 0 20px;
+  font-size: 22px;
   font-weight: 700;
-  margin-top: 20px;
-  margin-bottom: 20px;
   color: #fff;
 }
 
-.resume .resume-item {
-  padding: 0 0 20px 20px;
-  margin-top: -2px;
-  border-left: 2px solid rgba(255, 255, 255, 0.2);
-  position: relative;
+.resume .resume-title:first-child {
+  margin-top: 0;
 }
 
-.resume .resume-item h4 {
-  line-height: 18px;
-  font-size: 18px;
-  font-weight: 600;
-  text-transform: uppercase;
-  font-family: "Poppins", sans-serif;
+.resume .resume-title i {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  line-height: 1;
   color: #18d26e;
-  margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
 }
 
-.resume .resume-item h5 {
-  font-size: 16px;
-  background: rgba(255, 255, 255, 0.15);
-  padding: 5px 15px;
-  display: inline-block;
-  font-weight: 600;
-  margin-bottom: 10px;
+.resume .resume-item {
+  position: relative;
+  margin: 0 0 16px 32px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-top: 2px solid rgba(255, 255, 255, 0.15);
+  transition:
+    background 0.3s,
+    border-color 0.3s;
 }
 
-.resume .resume-item ul {
-  padding-left: 20px;
+.resume .resume-item:hover {
+  background: rgba(255, 255, 255, 0.12);
 }
 
-.resume .resume-item ul li {
-  padding-bottom: 10px;
+.resume .resume-item:hover,
+.resume .resume-item.current {
+  border-top-color: #18d26e;
 }
 
-.resume .resume-item:last-child {
-  padding-bottom: 0;
-}
-
+/* Timeline dot */
 .resume .resume-item::before {
   content: "";
   position: absolute;
-  width: 16px;
-  height: 16px;
-  border-radius: 50px;
-  left: -9px;
-  top: 0;
-  background: #18d26e;
+  top: 22px;
+  left: -29px;
+  width: 14px;
+  height: 14px;
   border: 2px solid #18d26e;
+  border-radius: 50%;
+}
+
+.resume .resume-item.current::before {
+  background: #18d26e;
+  box-shadow: 0 0 0 4px rgba(24, 210, 110, 0.25);
+}
+
+/* Timeline line, from this dot to the next one */
+.resume .resume-item:has(+ .resume-item)::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  bottom: -36px;
+  left: -23px;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.resume .resume-item h4 {
+  margin-bottom: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.resume .resume-item h5 {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 5px 12px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #18d26e;
+  background: rgba(24, 210, 110, 0.12);
+  border-radius: 10px;
+}
+
+.resume .resume-item p {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #cccccc;
+}
+
+.resume .resume-item b {
+  color: #fff;
+}
+
+.resume .resume-item a {
+  overflow-wrap: anywhere;
+}
+
+.resume .resume-item ul {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  font-size: 15px;
+  color: #cccccc;
+}
+
+.resume .resume-item ul li + li {
+  margin-top: 8px;
+}
+
+.resume .resume-item ul li::marker {
+  color: #18d26e;
+}
+
+.resume .resume-item > :last-child {
+  margin-bottom: 0;
 }
 
 /*--------------------------------------------------------------
