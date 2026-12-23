@@ -798,30 +798,45 @@ section .container {
 # Interests
 --------------------------------------------------------------*/
 .interests .icon-box {
-  display: flex;
-  align-items: center;
-  padding: 20px;
+  height: 100%;
+  padding: 24px 12px;
+  text-align: center;
   background: rgba(255, 255, 255, 0.08);
-  transition: ease-in-out 0.3s;
+  border-top: 2px solid var(--accent);
+  transition: background 0.3s;
 }
 
 .interests .icon-box i {
-  font-size: 32px;
-  padding-right: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 14px;
+  font-size: 28px;
   line-height: 1;
+  color: var(--accent);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  transition:
+    color 0.3s,
+    background 0.3s;
 }
 
 .interests .icon-box h3 {
-  font-weight: 700;
   margin: 0;
-  padding: 0;
-  line-height: 1;
   font-size: 16px;
+  font-weight: 700;
   color: #fff;
 }
 
 .interests .icon-box:hover {
   background: rgba(255, 255, 255, 0.12);
+}
+
+.interests .icon-box:hover i {
+  color: #040404;
+  background: var(--accent);
 }
 
 /*--------------------------------------------------------------
