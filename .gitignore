@@ -3,3 +3,6 @@
 
 # AI
 /graphify-out
+
+# Installed only to run tools/build-icons.mjs
+node_modules/
