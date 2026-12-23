@@ -976,167 +976,154 @@ section .container {
 /*--------------------------------------------------------------
 # Portfolio
 --------------------------------------------------------------*/
-.portfolio .portfolio-item {
+.portfolio #portfolio-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
   margin-bottom: 30px;
 }
 
-.portfolio .portfolio-item img {
-  cursor: pointer;
-}
-
-.portfolio .portfolio-item img:hover {
-  transform: translateY(-10px);
-}
-
-.portfolio #portfolio-flters {
-  padding: 0;
-  margin: 0 auto 15px auto;
-  list-style: none;
-  text-align: center;
-  border-radius: 50px;
-  padding: 2px 15px;
-}
-
-.portfolio #portfolio-flters li {
-  cursor: pointer;
-  display: inline-block;
-  padding: 8px 16px 10px 16px;
+.portfolio #portfolio-filters button {
+  padding: 10px 18px;
+  font-family: "Poppins", sans-serif;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1;
-  text-transform: uppercase;
   color: #fff;
-  background: rgba(255, 255, 255, 0.1);
-  margin: 0 3px 10px 3px;
-  transition: all 0.3s ease-in-out;
-  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 0;
+  border-radius: 10px;
+  transition: background 0.3s;
 }
 
-.portfolio #portfolio-flters li:hover,
-.portfolio #portfolio-flters li.filter-active {
+.portfolio #portfolio-filters button:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.portfolio #portfolio-filters button[aria-pressed="true"] {
+  color: #040404;
   background: #18d26e;
 }
 
-.portfolio #portfolio-flters li:last-child {
-  margin-right: 0;
-}
-
-.portfolio .portfolio-wrap {
-  transition: 0.3s;
-  position: relative;
-  overflow: hidden;
-  z-index: 1;
-  background: rgba(0, 0, 0, 0.6);
-}
-
-.portfolio .portfolio-wrap::before {
-  content: "";
-  background: rgba(0, 0, 0, 0.6);
-  position: absolute;
-  left: 30px;
-  right: 30px;
-  top: 30px;
-  bottom: 30px;
-  transition: all ease-in-out 0.3s;
-  z-index: 2;
-  opacity: 0;
-}
-
-.portfolio .portfolio-wrap .portfolio-info {
-  opacity: 0;
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  text-align: center;
-  z-index: 3;
-  transition: all ease-in-out 0.3s;
+.portfolio .portfolio-card {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  border-top: 2px solid #18d26e;
+  transition: background 0.3s;
 }
 
-.portfolio .portfolio-wrap .portfolio-info::before {
+.portfolio .portfolio-card:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.portfolio .portfolio-lightbox {
   display: block;
-  content: "";
-  width: 48px;
-  height: 48px;
-  position: absolute;
-  top: 35px;
-  left: 35px;
-  border-top: 3px solid #fff;
-  border-left: 3px solid #fff;
-  transition: all 0.5s ease 0s;
-  z-index: 9994;
+  overflow: hidden;
+  cursor: zoom-in;
 }
 
-.portfolio .portfolio-wrap .portfolio-info::after {
+.portfolio .portfolio-lightbox img {
   display: block;
-  content: "";
-  width: 48px;
-  height: 48px;
-  position: absolute;
-  bottom: 35px;
-  right: 35px;
-  border-bottom: 3px solid #fff;
-  border-right: 3px solid #fff;
-  transition: all 0.5s ease 0s;
-  z-index: 9994;
+  width: 100%;
+  aspect-ratio: 1.9;
+  object-fit: cover;
+  transition: transform 0.4s;
 }
 
-.portfolio .portfolio-wrap .portfolio-info h4 {
+.portfolio .portfolio-card:hover .portfolio-lightbox img {
+  transform: scale(1.04);
+}
+
+.portfolio .portfolio-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+}
+
+.portfolio .portfolio-type {
+  padding: 5px 12px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #18d26e;
+  background: rgba(24, 210, 110, 0.12);
+  border-radius: 10px;
+}
+
+.portfolio .portfolio-body h3 {
+  margin: 14px 0 10px;
+  font-family: "Poppins", sans-serif;
   font-size: 20px;
-  color: #fff;
   font-weight: 600;
 }
 
-.portfolio .portfolio-wrap .portfolio-info p {
-  color: #ffffff;
-  font-size: 14px;
-  text-transform: uppercase;
-  padding: 0;
-  margin: 0;
+.portfolio .portfolio-body p {
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #cccccc;
 }
 
-.portfolio .portfolio-wrap .portfolio-links {
-  text-align: center;
-  z-index: 4;
-}
-
-.portfolio .portfolio-wrap .portfolio-links a {
+.portfolio .portfolio-body p b {
   color: #fff;
-  margin: 0 2px;
-  font-size: 28px;
-  display: inline-block;
-  transition: 0.3s;
 }
 
-.portfolio .portfolio-wrap .portfolio-links a:hover {
-  color: #63eda3;
+.portfolio .portfolio-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: auto 0 20px;
+  padding: 0;
+  list-style: none;
 }
 
-.portfolio .portfolio-wrap:hover::before {
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  opacity: 1;
+.portfolio .portfolio-stack li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
 }
 
-.portfolio .portfolio-wrap:hover .portfolio-info {
-  opacity: 1;
+.portfolio .portfolio-stack img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
 }
 
-.portfolio .portfolio-wrap:hover .portfolio-info::before {
-  top: 15px;
-  left: 15px;
+.portfolio .portfolio-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-.portfolio .portfolio-wrap:hover .portfolio-info::after {
-  bottom: 15px;
-  right: 15px;
+.portfolio .portfolio-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #18d26e;
+  border-radius: 10px;
+  transition:
+    color 0.3s,
+    background 0.3s;
+}
+
+.portfolio .portfolio-links a:hover {
+  color: #040404;
+  background: #18d26e;
+}
+
+.portfolio .portfolio-links i {
+  font-size: 18px;
 }
 
 /*--------------------------------------------------------------
@@ -1197,9 +1184,8 @@ section .container {
   font-style: italic;
   margin: 0 15px 0 15px;
   padding: 20px 20px 60px 20px;
-  background: rgba(255, 255, 255, 0.1);
-  position: relative;
-  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-top: 2px solid #18d26e;
   position: relative;
   z-index: 1;
 }

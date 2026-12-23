@@ -1174,498 +1174,296 @@
             <p>My Works</p>
           </div>
 
-          <div class="row">
-            <div class="col-lg-12 d-flex justify-content-center">
-              <ul id="portfolio-flters">
-                <li data-filter="*" class="filter-active">All</li>
-                <li data-filter=".filter-app">Mobile Application</li>
-                <li data-filter=".filter-web">Web Application</li>
-              </ul>
-            </div>
+          <div id="portfolio-filters">
+            <button type="button" data-filter="*" aria-pressed="true">
+              All
+            </button>
+            <button type="button" data-filter=".filter-app" aria-pressed="false">
+              Mobile Application
+            </button>
+            <button type="button" data-filter=".filter-web" aria-pressed="false">
+              Web Application
+            </button>
           </div>
 
-          <div class="row portfolio-container">
-            <div
-              class="col-lg-6 col-md-12 portfolio-item filter-web filter-app"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/web-patintero.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>Patintero 3D</h4>
-                  <p>Web / Mobile Application</p>
+          <div class="row g-4 mb-5">
+            <div class="col-lg-6 portfolio-item filter-web filter-app">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/web-patintero.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/web-patintero.png" loading="lazy" alt="Patintero 3D screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Web / Mobile Application</span>
+                  <h3>Patintero 3D</h3>
+                  <p>
+                    A 3D multiplayer game based on the traditional Filipino game
+                    Patintero, built with Vue.js, Vuetify, Three.js and WebRTC.
+                    Sole developer of this side project, now used by players in
+                    the Philippines and abroad. Also available as an iOS app,
+                    built with CapacitorJS and Three.js.
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
+                    <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
+                    <li><img src="assets/img/logos/logo-ts.png" alt="" /> TypeScript</li>
+                    <li><img src="assets/img/logos/logo-capacitor.png" alt="" /> CapacitorJS</li>
+                    <li><img src="assets/img/logos/logo-supa.png" alt="" /> Supabase</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/web-patintero.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
-                    </a>
                     <a href="https://3d-patintero.vercel.app" target="_blank">
-                      <i class="bx bx-link"></i>
+                      <i class="bx bx-link-external" aria-hidden="true"></i> Visit Site
                     </a>
-                    <a href="#" target="_blank">
-                      <i class="bx bxl-apple"></i>
+                    <a href="https://apps.apple.com/us/app/patintero-3d/id6846314686" target="_blank">
+                      <i class="bx bxl-apple" aria-hidden="true"></i> App Store
                     </a>
                   </div>
                 </div>
               </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  A 3D multiplayer game based on the traditional Filipino game
-                  Patintero, built with Vue.js, Vuetify, Three.js and WebRTC.
-                  Sole developer of this side project, now used by players in
-                  the Philippines and abroad. Upcoming mobile app version built
-                  with CapacitorJS and Three.js.
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vue.png"
-                  height="50px"
-                  alt="Vue"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vuetify.png"
-                  height="50px"
-                  alt="Vuetify"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-ts.png"
-                  height="50px"
-                  alt="Typescript"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-capacitor.png"
-                  height="50px"
-                  alt="Capacitor"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-supa.png"
-                  height="50px"
-                  alt="Supabase"
-                />
-              </div>
             </div>
 
-            <div class="col-lg-6 col-md-12 portfolio-item filter-web">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/web-dh.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>Decoding Heaven</h4>
-                  <p>Web Application</p>
+            <div class="col-lg-6 portfolio-item filter-web">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/web-dh.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/web-dh.png" loading="lazy" alt="Decoding Heaven screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Web Application</span>
+                  <h3>Decoding Heaven</h3>
+                  <p>
+                    A community platform where users submit their dreams and get
+                    interpretations from experts and peers. Lead developer of the
+                    web application, integrating Stripe payments, OpenAI-assisted
+                    features and Twilio messaging, along with ApexCharts,
+                    FullCalendar and Pinia.
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
+                    <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
+                    <li><img src="assets/img/logos/logo-ts.png" alt="" /> TypeScript</li>
+                    <li><img src="assets/img/logos/logo-laravel.png" alt="" /> Laravel</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/web-dh.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
-                    </a>
                     <a href="https://www.decodingheaven.com" target="_blank">
-                      <i class="bx bx-link"></i>
+                      <i class="bx bx-link-external" aria-hidden="true"></i> Visit Site
                     </a>
                   </div>
                 </div>
               </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  A community platform where users submit their dreams and get
-                  interpretations from experts and peers. Lead developer of the
-                  web application, integrating Stripe payments, OpenAI-assisted
-                  features and Twilio messaging, along with ApexCharts,
-                  FullCalendar and Pinia.
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vue.png"
-                  height="50px"
-                  alt="Vue"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vuetify.png"
-                  height="50px"
-                  alt="Vuetify"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-ts.png"
-                  height="50px"
-                  alt="Typescript"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-laravel.png"
-                  height="50px"
-                  alt="Laravel"
-                />
-              </div>
             </div>
 
-            <div class="col-lg-6 col-md-12 portfolio-item filter-web">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/web-quizmosa.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>Quizmosa</h4>
-                  <p>Web Application</p>
+            <div class="col-lg-6 portfolio-item filter-web">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/web-quizmosa.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/web-quizmosa.png" loading="lazy" alt="Quizmosa screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Web Application</span>
+                  <h3>Quizmosa</h3>
+                  <p>
+                    A quiz platform for educators and learners: create timed
+                    multiple-choice quizzes, track progress, and compare pre-test
+                    and post-test results with item analysis. Sole developer of
+                    this side project, now used by trainers in Butuan City.
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
+                    <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
+                    <li><img src="assets/img/logos/logo-ts.png" alt="" /> TypeScript</li>
+                    <li><img src="assets/img/logos/logo-supa.png" alt="" /> Supabase</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/web-quizmosa.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
-                    </a>
                     <a href="https://quizmosa.vercel.app" target="_blank">
-                      <i class="bx bx-link"></i>
+                      <i class="bx bx-link-external" aria-hidden="true"></i> Visit Site
                     </a>
                   </div>
                 </div>
               </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  A quiz platform for educators and learners: create timed
-                  multiple-choice quizzes, track progress, and compare pre-test
-                  and post-test results with item analysis. Sole developer of
-                  this side project, now used by trainers in Butuan City.
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vue.png"
-                  height="50px"
-                  alt="Vue"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vuetify.png"
-                  height="50px"
-                  alt="Vuetify"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-ts.png"
-                  height="50px"
-                  alt="Typescript"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-supa.png"
-                  height="50px"
-                  alt="Supabase"
-                />
-              </div>
             </div>
 
-            <div
-              class="col-lg-6 col-md-12 portfolio-item filter-web filter-app"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/web-czarles.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>C'zarles Construction and Supply</h4>
-                  <p>Web / Mobile Application</p>
+            <div class="col-lg-6 portfolio-item filter-web filter-app">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/web-czarles.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/web-czarles.png" loading="lazy" alt="C'zarles Construction and Supply screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Web / Mobile Application</span>
+                  <h3>C'zarles Construction and Supply</h3>
+                  <p>
+                    The C'zarles Construction and Supply website, web application
+                    and mobile app: an all-in-one HRIS for construction firms, now
+                    used by <b>234+ employees</b>. Its attendance system combines
+                    GPS location verification with camera capture for secure,
+                    accurate time tracking. Lead developer of a 3-person team (1
+                    web developer and 1 mobile developer).
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
+                    <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
+                    <li><img src="assets/img/logos/logo-flutter.png" alt="" /> Flutter</li>
+                    <li><img src="assets/img/logos/logo-supa.png" alt="" /> Supabase</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/web-czarles1.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
-                    </a>
                     <a href="https://czarles.com" target="_blank">
-                      <i class="bx bx-link"></i>
+                      <i class="bx bx-link-external" aria-hidden="true"></i> Visit Site
                     </a>
-                    <a
-                      href="https://play.google.com/store/apps/details?id=com.czarles.app&hl=en"
-                      target="_blank"
-                    >
-                      <i class="bx bxl-play-store"></i>
+                    <a href="https://play.google.com/store/apps/details?id=com.czarles.app&hl=en" target="_blank">
+                      <i class="bx bxl-play-store" aria-hidden="true"></i> Google Play
                     </a>
                   </div>
                 </div>
               </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  The C'zarles Construction and Supply website, web application
-                  and mobile app: an all-in-one HRIS for construction firms, now
-                  used by <b>234+ employees</b>. Its attendance system combines
-                  GPS location verification with camera capture for secure,
-                  accurate time tracking. Lead developer of a 3-person team (1
-                  web developer and 1 mobile developer).
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vue.png"
-                  height="50px"
-                  alt="Vue"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vuetify.png"
-                  height="50px"
-                  alt="Vuetify"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-flutter.png"
-                  height="50px"
-                  alt="Flutter"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-supa.png"
-                  height="50px"
-                  alt="Supabase"
-                />
-              </div>
             </div>
 
-            <div class="col-lg-6 col-md-12 portfolio-item filter-app">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/app-fcc.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>Family Court Corner</h4>
-                  <p>Mobile Application</p>
+            <div class="col-lg-6 portfolio-item filter-app">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/app-fcc.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/app-fcc.png" loading="lazy" alt="Family Court Corner screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Mobile Application</span>
+                  <h3>Family Court Corner</h3>
+                  <p>
+                    The Android/iOS app of Family Court Corner, a documentation
+                    platform for high-conflict divorce and custody cases used by
+                    <b>27,000+ users</b> worldwide. Led the 6-person team behind
+                    the app, which lets parents and legal practitioners record
+                    incidents, evidence and attendance, generate reports and share
+                    them with their team in one secure place.
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-flutter.png" alt="" /> Flutter</li>
+                    <li><img src="assets/img/logos/logo-laravel.png" alt="" /> Laravel</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/app-fcc.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
+                    <a href="https://play.google.com/store/apps/details?id=fcc.v2.app&hl=en" target="_blank">
+                      <i class="bx bxl-play-store" aria-hidden="true"></i> Google Play
                     </a>
-                    <a
-                      href="https://play.google.com/store/apps/details?id=fcc.v2.app&hl=en"
-                      target="_blank"
-                    >
-                      <i class="bx bxl-play-store"></i>
-                    </a>
-                    <a
-                      href="https://apps.apple.com/us/app/fcc-app/id6757566618"
-                      target="_blank"
-                    >
-                      <i class="bx bxl-apple"></i>
+                    <a href="https://apps.apple.com/us/app/fcc-app/id6757566618" target="_blank">
+                      <i class="bx bxl-apple" aria-hidden="true"></i> App Store
                     </a>
                   </div>
                 </div>
               </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  The Android/iOS app of Family Court Corner, a documentation
-                  platform for high-conflict divorce and custody cases used by
-                  <b>27,000+ users</b> worldwide. Led the 6-person team behind
-                  the app, which lets parents and legal practitioners record
-                  incidents, evidence and attendance, generate reports and share
-                  them with their team in one secure place.
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-flutter.png"
-                  height="50px"
-                  alt="Flutter"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-laravel.png"
-                  height="50px"
-                  alt="Laravel"
-                />
-              </div>
             </div>
 
-            <div class="col-lg-6 col-md-12 portfolio-item filter-web">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/web-fcc.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>Family Court Corner</h4>
-                  <p>Web Application</p>
+            <div class="col-lg-6 portfolio-item filter-web">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/web-fcc.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/web-fcc.png" loading="lazy" alt="Family Court Corner screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Web Application</span>
+                  <h3>Family Court Corner</h3>
+                  <p>
+                    The web application of Family Court Corner, used by
+                    <b>27,000+ users</b> to document incidents, track patterns and
+                    keep detailed records at any stage of a divorce or custody
+                    case. Led the version 2 rebuild, integrating Stripe billing,
+                    Twilio messaging, ApexCharts, FullCalendar, CASL permissions
+                    and Pinia state management.
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
+                    <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
+                    <li><img src="assets/img/logos/logo-laravel.png" alt="" /> Laravel</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/web-fcc.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
-                    </a>
                     <a href="https://familycourtcorner.com" target="_blank">
-                      <i class="bx bx-link"></i>
+                      <i class="bx bx-link-external" aria-hidden="true"></i> Visit Site
                     </a>
                   </div>
                 </div>
               </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  The web application of Family Court Corner, used by
-                  <b>27,000+ users</b> to document incidents, track patterns and
-                  keep detailed records at any stage of a divorce or custody
-                  case. Led the version 2 rebuild, integrating Stripe billing,
-                  Twilio messaging, ApexCharts, FullCalendar, CASL permissions
-                  and Pinia state management.
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vue.png"
-                  height="50px"
-                  alt="Vue"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vuetify.png"
-                  height="50px"
-                  alt="Vuetify"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-laravel.png"
-                  height="50px"
-                  alt="Laravel"
-                />
-              </div>
             </div>
 
-            <div class="col-lg-6 col-md-12 portfolio-item filter-web">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/web-sindbad.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>Sindbad.Tech</h4>
-                  <p>Web Application</p>
+            <div class="col-lg-6 portfolio-item filter-web">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/web-sindbad.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/web-sindbad.png" loading="lazy" alt="Sindbad.Tech screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Web Application</span>
+                  <h3>Sindbad.Tech</h3>
+                  <p>
+                    The landing pages and web application of Sindbad.Tech, a
+                    platform with <b>5,000+ registered users</b> and the hub for
+                    registration and login to Sindbad.bot services. Led a 5-person
+                    team that built the site, plus the backend APIs for the web
+                    dashboard and mobile app, with Sentry, Zendesk and Google
+                    Analytics integrations.
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
+                    <li><img src="assets/img/logos/logo-laravel.png" alt="" /> Laravel</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/web-sindbad.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
-                    </a>
                     <a href="https://sindbad.tech" target="_blank">
-                      <i class="bx bx-link"></i>
+                      <i class="bx bx-link-external" aria-hidden="true"></i> Visit Site
                     </a>
                   </div>
                 </div>
-              </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  The landing pages and web application of Sindbad.Tech, a
-                  platform with <b>5,000+ registered users</b> and the hub for
-                  registration and login to Sindbad.bot services. Led a 5-person
-                  team that built the site, plus the backend APIs for the web
-                  dashboard and mobile app, with Sentry, Zendesk and Google
-                  Analytics integrations.
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vue.png"
-                  height="50px"
-                  alt="Vue"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-laravel.png"
-                  height="50px"
-                  alt="Laravel"
-                />
               </div>
             </div>
 
-            <div class="col-lg-6 col-md-12 portfolio-item filter-web">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/web-graphly.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-info">
-                  <h4>Graphly.io</h4>
-                  <p>Web Application</p>
+            <div class="col-lg-6 portfolio-item filter-web">
+              <div class="portfolio-card">
+                <a
+                  href="assets/img/portfolio/web-graphly.png"
+                  data-gallery="portfolioGallery"
+                  class="portfolio-lightbox"
+                >
+                  <img src="assets/img/portfolio/web-graphly.png" loading="lazy" alt="Graphly.io screenshot" />
+                </a>
+                <div class="portfolio-body">
+                  <span class="portfolio-type">Web Application</span>
+                  <h3>Graphly.io</h3>
+                  <p>
+                    A software-as-a-service reporting platform for Keap users with
+                    <b>10,000+ registered users</b>, covering lead sources, funnel
+                    conversions, sales rep performance, revenue forecasts and net
+                    promoter surveys. Built new reports and features, including
+                    Fusedesk and Leaderboard reports, plus CSV export and batch
+                    actions across all reports.
+                  </p>
+                  <ul class="portfolio-stack" aria-label="Tech stack">
+                    <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
+                    <li><img src="assets/img/logos/logo-js.png" alt="" /> JavaScript</li>
+                    <li><img src="assets/img/logos/logo-laravel.png" alt="" /> Laravel</li>
+                  </ul>
                   <div class="portfolio-links">
-                    <a
-                      href="assets/img/portfolio/web-graphly.png"
-                      data-gallery="portfolioGallery"
-                      class="portfolio-lightbox"
-                      title=""
-                    >
-                      <i class="bx bx-search"></i>
-                    </a>
                     <a href="https://graphly.io" target="_blank">
-                      <i class="bx bx-link"></i>
+                      <i class="bx bx-link-external" aria-hidden="true"></i> Visit Site
                     </a>
                   </div>
                 </div>
-              </div>
-              <div class="text-center p-3">
-                <p class="m-2">
-                  A software-as-a-service reporting platform for Keap users with
-                  <b>10,000+ registered users</b>, covering lead sources, funnel
-                  conversions, sales rep performance, revenue forecasts and net
-                  promoter surveys. Built new reports and features, including
-                  Fusedesk and Leaderboard reports, plus CSV export and batch
-                  actions across all reports.
-                </p>
-                <p class="m-3"><b>Tech Stack</b></p>
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-vue.png"
-                  height="50px"
-                  alt="Vue"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-js.png"
-                  height="50px"
-                  alt="Javascript"
-                />
-                <img
-                  class="mt-1 mx-2"
-                  src="assets/img/logos/logo-laravel.png"
-                  height="50px"
-                  alt="Laravel"
-                />
               </div>
             </div>
           </div>
@@ -1935,7 +1733,6 @@
     <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
     <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
     <script src="assets/vendor/typed.js/typed.umd.js"></script>
 
