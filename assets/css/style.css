@@ -11,7 +11,7 @@ body {
 body::before {
   content: "";
   position: fixed;
-  background: #040404 url("../img/img-bg.jpg") center no-repeat;
+  background: #040404 url("../img/img-bg.webp") center no-repeat;
   background-size: cover;
   left: 0;
   right: 0;
@@ -42,6 +42,13 @@ body::before {
   100% {
     transform: translateY(0px);
     filter: grayscale(75%);
+  }
+}
+
+/* Keep this query the same as the preload links in index.html */
+@media (max-width: 768px) and (orientation: portrait) {
+  body::before {
+    background-image: url("../img/img-bg-portrait.webp");
   }
 }
 
@@ -1059,6 +1066,7 @@ section .container {
 .portfolio .portfolio-lightbox img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 1.9;
   object-fit: cover;
   transition: transform 0.4s;
@@ -1172,6 +1180,7 @@ section .container {
 
 .testimonials .testimonial-item .testimonial-img {
   width: 90px;
+  height: auto;
   border-radius: 50%;
   margin: -40px 0 0 40px;
   position: relative;

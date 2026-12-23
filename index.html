@@ -24,9 +24,25 @@
     <link href="assets/img/logo-small.png" rel="icon" />
     <link href="assets/img/logo.png" rel="apple-touch-icon" />
 
-    <!-- Google Fonts -->
+    <!-- Background image, needed by style.css -->
     <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      rel="preload"
+      as="image"
+      href="assets/img/img-bg-portrait.webp"
+      media="(max-width: 768px) and (orientation: portrait)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/img/img-bg.webp"
+      media="not all and (max-width: 768px) and (orientation: portrait)"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..700;1,400..700&family=Poppins:wght@400;500;600;700&family=Raleway:wght@500..700&display=swap"
       rel="stylesheet"
     />
 
@@ -35,20 +51,24 @@
       href="assets/vendor/bootstrap/css/bootstrap.min.css"
       rel="stylesheet"
     />
-    <link
-      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+    <link href="assets/vendor/icons/icons.css" rel="stylesheet" />
     <link
       href="assets/vendor/glightbox/css/glightbox.min.css"
       rel="stylesheet"
     />
-    <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet" />
     <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
 
     <!-- Template Main CSS File -->
     <link href="assets/css/style.css" rel="stylesheet" />
+
+    <!-- Scripts: defer runs them in order, after the page is parsed -->
+    <script defer src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script defer src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script defer src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script defer src="assets/vendor/typed.js/typed.umd.js"></script>
+    <script defer src="assets/vendor/parallax/parallax.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/contact-scene.js"></script>
   </head>
 
   <body>
@@ -136,7 +156,9 @@
               class="col-lg-4 d-flex justify-content-center align-items-center"
             >
               <img
-                src="assets/img/img-me1.jpg"
+                src="assets/img/img-me1.webp"
+                width="800"
+                height="1000"
                 class="img-fluid"
                 alt=""
                 id="profile"
@@ -181,7 +203,7 @@
                   <img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify
                 </li>
                 <li>
-                  <img src="assets/img/logos/logo-ts.png" alt="" /> TypeScript
+                  <img src="assets/img/logos/logo-ts.webp" alt="" /> TypeScript
                 </li>
                 <li>
                   <img src="assets/img/logos/logo-laravel.png" alt="" /> Laravel
@@ -193,7 +215,7 @@
                   <img src="assets/img/logos/logo-flutter.png" alt="" /> Flutter
                 </li>
                 <li>
-                  <img src="assets/img/logos/logo-capacitor.png" alt="" /> CapacitorJS
+                  <img src="assets/img/logos/logo-capacitor.webp" alt="" /> CapacitorJS
                 </li>
                 <li>
                   <img src="assets/img/logos/logo-electron.png" alt="" /> ElectronJS
@@ -355,7 +377,7 @@
                   </li>
                   <li>
                     <span class="skill-logo">
-                      <img src="assets/img/logos/logo-ts.png" alt="" />
+                      <img src="assets/img/logos/logo-ts.webp" alt="" />
                     </span>
                     <span class="skill-name">TypeScript</span>
                     <span class="skill-years"><b>2+</b> years</span>
@@ -427,7 +449,7 @@
                   </li>
                   <li>
                     <span class="skill-logo">
-                      <img src="assets/img/logos/logo-capacitor.png" alt="" />
+                      <img src="assets/img/logos/logo-capacitor.webp" alt="" />
                     </span>
                     <span class="skill-name">CapacitorJS</span>
                     <span class="skill-years"><b>3+</b> years</span>
@@ -1156,11 +1178,11 @@
             <div class="col-lg-6 portfolio-item filter-web filter-app">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/web-patintero.png"
+                  href="assets/img/portfolio/web-patintero.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/web-patintero.png" loading="lazy" alt="Patintero 3D screenshot" />
+                  <img src="assets/img/portfolio/web-patintero-thumb.webp" width="1280" height="672" loading="lazy" alt="Patintero 3D screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Web / Mobile Application</span>
@@ -1175,8 +1197,8 @@
                   <ul class="tech-stack" aria-label="Tech stack">
                     <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
                     <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
-                    <li><img src="assets/img/logos/logo-ts.png" alt="" /> TypeScript</li>
-                    <li><img src="assets/img/logos/logo-capacitor.png" alt="" /> CapacitorJS</li>
+                    <li><img src="assets/img/logos/logo-ts.webp" alt="" /> TypeScript</li>
+                    <li><img src="assets/img/logos/logo-capacitor.webp" alt="" /> CapacitorJS</li>
                     <li><img src="assets/img/logos/logo-supa.png" alt="" /> Supabase</li>
                   </ul>
                   <div class="portfolio-links">
@@ -1194,11 +1216,11 @@
             <div class="col-lg-6 portfolio-item filter-web">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/web-dh.png"
+                  href="assets/img/portfolio/web-dh.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/web-dh.png" loading="lazy" alt="Decoding Heaven screenshot" />
+                  <img src="assets/img/portfolio/web-dh-thumb.webp" width="1280" height="672" loading="lazy" alt="Decoding Heaven screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Web Application</span>
@@ -1213,7 +1235,7 @@
                   <ul class="tech-stack" aria-label="Tech stack">
                     <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
                     <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
-                    <li><img src="assets/img/logos/logo-ts.png" alt="" /> TypeScript</li>
+                    <li><img src="assets/img/logos/logo-ts.webp" alt="" /> TypeScript</li>
                     <li><img src="assets/img/logos/logo-laravel.png" alt="" /> Laravel</li>
                   </ul>
                   <div class="portfolio-links">
@@ -1228,11 +1250,11 @@
             <div class="col-lg-6 portfolio-item filter-web">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/web-quizmosa.png"
+                  href="assets/img/portfolio/web-quizmosa.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/web-quizmosa.png" loading="lazy" alt="Quizmosa screenshot" />
+                  <img src="assets/img/portfolio/web-quizmosa-thumb.webp" width="1280" height="672" loading="lazy" alt="Quizmosa screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Web Application</span>
@@ -1246,7 +1268,7 @@
                   <ul class="tech-stack" aria-label="Tech stack">
                     <li><img src="assets/img/logos/logo-vue.png" alt="" /> Vue.js</li>
                     <li><img src="assets/img/logos/logo-vuetify.png" alt="" /> Vuetify</li>
-                    <li><img src="assets/img/logos/logo-ts.png" alt="" /> TypeScript</li>
+                    <li><img src="assets/img/logos/logo-ts.webp" alt="" /> TypeScript</li>
                     <li><img src="assets/img/logos/logo-supa.png" alt="" /> Supabase</li>
                   </ul>
                   <div class="portfolio-links">
@@ -1261,11 +1283,11 @@
             <div class="col-lg-6 portfolio-item filter-web filter-app">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/web-czarles.png"
+                  href="assets/img/portfolio/web-czarles.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/web-czarles.png" loading="lazy" alt="C'zarles Construction and Supply screenshot" />
+                  <img src="assets/img/portfolio/web-czarles-thumb.webp" width="1280" height="672" loading="lazy" alt="C'zarles Construction and Supply screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Web / Mobile Application</span>
@@ -1299,11 +1321,11 @@
             <div class="col-lg-6 portfolio-item filter-app">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/app-fcc.png"
+                  href="assets/img/portfolio/app-fcc.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/app-fcc.png" loading="lazy" alt="Family Court Corner screenshot" />
+                  <img src="assets/img/portfolio/app-fcc-thumb.webp" width="1280" height="672" loading="lazy" alt="Family Court Corner screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Mobile Application</span>
@@ -1335,11 +1357,11 @@
             <div class="col-lg-6 portfolio-item filter-web">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/web-fcc.png"
+                  href="assets/img/portfolio/web-fcc.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/web-fcc.png" loading="lazy" alt="Family Court Corner screenshot" />
+                  <img src="assets/img/portfolio/web-fcc-thumb.webp" width="1280" height="672" loading="lazy" alt="Family Court Corner screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Web Application</span>
@@ -1369,11 +1391,11 @@
             <div class="col-lg-6 portfolio-item filter-web">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/web-sindbad.png"
+                  href="assets/img/portfolio/web-sindbad.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/web-sindbad.png" loading="lazy" alt="Sindbad.Tech screenshot" />
+                  <img src="assets/img/portfolio/web-sindbad-thumb.webp" width="1280" height="672" loading="lazy" alt="Sindbad.Tech screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Web Application</span>
@@ -1402,11 +1424,11 @@
             <div class="col-lg-6 portfolio-item filter-web">
               <div class="portfolio-card">
                 <a
-                  href="assets/img/portfolio/web-graphly.png"
+                  href="assets/img/portfolio/web-graphly.webp"
                   data-gallery="portfolioGallery"
                   class="portfolio-lightbox"
                 >
-                  <img src="assets/img/portfolio/web-graphly.png" loading="lazy" alt="Graphly.io screenshot" />
+                  <img src="assets/img/portfolio/web-graphly-thumb.webp" width="1280" height="672" loading="lazy" alt="Graphly.io screenshot" />
                 </a>
                 <div class="portfolio-body">
                   <span class="portfolio-type">Web Application</span>
@@ -1462,7 +1484,10 @@
                     <i class="bx bxs-quote-alt-right quote-icon-right"></i>
                   </p>
                   <img
-                    src="assets/img/testimonials/trent-chapman-testimonial.png"
+                    src="assets/img/testimonials/trent-chapman-testimonial.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
                     class="testimonial-img"
                     alt=""
                   />
@@ -1484,7 +1509,10 @@
                     <i class="bx bxs-quote-alt-right quote-icon-right"></i>
                   </p>
                   <img
-                    src="assets/img/testimonials/damien-rufus-testimonial.png"
+                    src="assets/img/testimonials/damien-rufus-testimonial.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
                     class="testimonial-img"
                     alt=""
                   />
@@ -1506,7 +1534,10 @@
                     <i class="bx bxs-quote-alt-right quote-icon-right"></i>
                   </p>
                   <img
-                    src="assets/img/testimonials/ryan-fenn-testimonial.png"
+                    src="assets/img/testimonials/ryan-fenn-testimonial.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
                     class="testimonial-img"
                     alt=""
                   />
@@ -1529,7 +1560,10 @@
                     <i class="bx bxs-quote-alt-right quote-icon-right"></i>
                   </p>
                   <img
-                    src="assets/img/testimonials/brett-farr-testimonial.png"
+                    src="assets/img/testimonials/brett-farr-testimonial.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
                     class="testimonial-img"
                     alt=""
                   />
@@ -1550,7 +1584,10 @@
                     <i class="bx bxs-quote-alt-right quote-icon-right"></i>
                   </p>
                   <img
-                    src="assets/img/testimonials/bryan-hatch-testimonial.png"
+                    src="assets/img/testimonials/bryan-hatch-testimonial.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
                     class="testimonial-img"
                     alt=""
                   />
@@ -1586,7 +1623,7 @@
                 role="img"
                 aria-label="Animation of a developer at a desk releasing web, Android and iOS apps, with cards that read Leader and Educator"
               >
-                <img src="assets/img/img-contact.png" alt="" />
+                <img src="assets/img/img-contact.webp" width="1000" height="1000" loading="lazy" alt="" />
               </div>
 
               <ul class="contact-roles">
@@ -1683,18 +1720,5 @@
         &nbsp; <b>J.I. Penalver | Personal Website</b>
       </span>
     </div>
-
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-    <script src="assets/vendor/typed.js/typed.umd.js"></script>
-
-    <!-- Added Vendor JS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/parallax/3.1.0/parallax.min.js"></script>
-
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
-    <script type="module" src="assets/js/contact-scene.js"></script>
   </body>
 </html>
