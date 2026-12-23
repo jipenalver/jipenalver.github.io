@@ -9,7 +9,7 @@ Live site: <https://jipenalver.github.io>
 - HTML, CSS, and JavaScript, with no build step
 - [Bootstrap](https://getbootstrap.com/) 5.3.2
 - Icons: Bootstrap Icons, Boxicons, and Remix Icon
-- UI libraries: GLightbox, Isotope, PureCounter, Swiper, Typed.js, Waypoints, and Parallax.js
+- UI libraries: GLightbox, PureCounter, Swiper, Three.js, Typed.js, and Parallax.js
 
 All libraries are stored in `assets/vendor/`, except Parallax.js and Google Fonts, which load from a CDN.
 
@@ -20,14 +20,14 @@ All libraries are stored in `assets/vendor/`, except Parallax.js and Google Font
 ├── index.html       # All page content
 └── assets/
     ├── css/style.css  # Site styles
-    ├── js/main.js     # Site scripts
+    ├── js/            # Site scripts and the 3D contact scene
     ├── img/           # Images
     └── vendor/        # Third-party libraries
 ```
 
 ## Run Locally
 
-Open `index.html` in a browser, or serve the project folder:
+Serve the project folder. Opening `index.html` directly also works, but the Contact section then shows a still image instead of the 3D animation.
 
 ```bash
 python3 -m http.server 8000
