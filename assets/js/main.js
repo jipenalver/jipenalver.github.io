@@ -43,14 +43,12 @@
    */
   const preloader = select("#preloader");
   if (preloader) {
-    window.addEventListener("load", () => {
-      setTimeout(() => {
-        preloader.classList.add("loaded");
-      }, 2000);
-      setTimeout(() => {
-        preloader.remove();
-      }, 3000);
-    });
+    setTimeout(() => {
+      preloader.classList.add("loaded");
+    }, 2000);
+    setTimeout(() => {
+      preloader.remove();
+    }, 3000);
   }
 
   /**

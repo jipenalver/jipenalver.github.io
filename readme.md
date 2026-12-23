@@ -11,13 +11,14 @@ Live site: <https://jipenalver.github.io>
 - Icons: Bootstrap Icons, Boxicons, and Remix Icon
 - UI libraries: GLightbox, PureCounter, Swiper, Three.js, Typed.js, and Parallax.js
 
-All libraries are stored in `assets/vendor/`, except Parallax.js and Google Fonts, which load from a CDN.
+All libraries are stored in `assets/vendor/`, except Google Fonts, which load from a CDN.
 
 ## Project Structure
 
 ```text
 .
 ├── index.html       # All page content
+├── tools/           # Icon build script
 └── assets/
     ├── css/style.css  # Site styles
     ├── js/            # Site scripts and the 3D contact scene
@@ -34,3 +35,16 @@ python3 -m http.server 8000
 ```
 
 Then go to <http://localhost:8000>.
+
+## Keep It Fast
+
+**Icons:** the site loads only the icons it uses, from `assets/vendor/icons/`. After you add a new icon to the page, rebuild that folder:
+
+```bash
+npm install --no-save subset-font && node tools/build-icons.mjs
+```
+
+**Images:** use WebP. Each portfolio project needs two files in `assets/img/portfolio/`:
+
+- `name-thumb.webp`, 1280px wide, for the card
+- `name.webp`, 2400px wide, for the full-screen view
