@@ -58,6 +58,209 @@ body::before {
   }
 }
 
+/*--------------------------------------------------------------
+# Seasonal Decor (added by assets/js/season.js)
+--------------------------------------------------------------*/
+#season {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#season svg {
+  display: block;
+}
+
+.season-top {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.4s ease-in-out;
+}
+
+/* Clear the fixed top bar that the inner sections have */
+#header.header-top ~ #season .season-top {
+  transform: translateY(80px);
+}
+
+#season .season-garland {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  margin-left: -1800px;
+}
+
+.season-wire {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.35);
+  stroke-width: 1.5;
+}
+
+.season-twinkle {
+  animation: season-twinkle 4s ease-in-out infinite;
+}
+
+.season-twinkle:nth-of-type(3) {
+  animation-delay: -1.3s;
+}
+
+.season-twinkle:nth-of-type(4) {
+  animation-delay: -2.6s;
+}
+
+.season-hang {
+  position: absolute;
+  top: 0;
+  padding-top: var(--length);
+  translate: -50% 0;
+}
+
+.season-hang,
+.season-digit {
+  transform-origin: top center;
+  animation: season-swing 6s ease-in-out var(--delay) infinite;
+}
+
+.season-hang::before,
+.season-digit::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: var(--length);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.season-year {
+  position: absolute;
+  top: 0;
+  left: calc(50% + 385px);
+  display: flex;
+  gap: 10px;
+  translate: -50% 0;
+}
+
+.season-digit {
+  position: relative;
+  padding-top: var(--length);
+  font: 700 130px/1 "Poppins", sans-serif;
+  color: #0b1f16;
+  -webkit-text-stroke: 3px #35e888;
+  text-shadow: 0 0 28px rgba(24, 210, 110, 0.8);
+}
+
+/* Digits have empty space above them, so their thread runs a little longer */
+.season-digit::before {
+  height: calc(var(--length) + 0.17em);
+}
+
+.season-drift {
+  position: absolute;
+  top: 0;
+  opacity: 0;
+  animation: season-fall linear infinite;
+}
+
+.season-rise {
+  animation-name: season-rise;
+}
+
+.season-snow {
+  display: block;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+.season-confetti {
+  display: block;
+  width: 6px;
+  height: 12px;
+  border-radius: 1px;
+}
+
+@keyframes season-twinkle {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes season-swing {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes season-fall {
+  0% {
+    transform: translate(0, -5vh);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate(var(--sway), 105vh) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+@keyframes season-rise {
+  0% {
+    transform: translate(0, 105vh);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  75% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate(var(--sway), 0);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 992px) {
+  .season-year {
+    left: 50%;
+  }
+
+  .season-digit {
+    font-size: 72px;
+    -webkit-text-stroke-width: 2px;
+  }
+
+  .season-drift:nth-child(even) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .season-twinkle,
+  .season-hang,
+  .season-digit {
+    animation: none;
+  }
+
+  .season-drift {
+    display: none;
+  }
+}
+
+/*--------------------------------------------------------------
+# Links and Headings
+--------------------------------------------------------------*/
 a {
   color: #18d26e;
   text-decoration: none;

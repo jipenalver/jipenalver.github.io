@@ -48,3 +48,7 @@ npm install --no-save subset-font && node tools/build-icons.mjs
 
 - `name-thumb.webp`, 1280px wide, for the card
 - `name.webp`, 2400px wide, for the full-screen view
+
+## Seasonal Decor
+
+The background is decorated for Christmas in December, the new year in January, and Valentine's in February. To preview a month at any time, add `?season=12`, `?season=1`, or `?season=2` to the address. The decor is in `assets/js/season.js`.
